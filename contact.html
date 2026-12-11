@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>EvryDaze Cafe</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="evrydaze.css" rel="stylesheet">
+</head>
+<body>
+<div id="wrapper">
+
+<header>
+<a href="index.html"><img src="logo.png" alt="EvryDaze Cafe Logo" id="logo">
+</header>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="menu.html">Menu</a>
+<a href="shop.html">Shop</a>
+<a href="rewards.html">Rewards</a>
+<a href="contact.html">Contact</a>
+<a href="faq.html">FAQ</a>
+</nav>
+<div id="contacthero"></div>
+<main>
+<h2>Contact EvryDaze Cafe</h2>
+<p>Please fill out the form below if you have questions or would like to share your feedback.</p>
+
+<form>
+<label for="name">Name:</label><br>
+<input type="text" id="name" name="name"><br><br>
+<label for="email">Email:</label><br>
+<input type="email" id="email" name="email"><br><br>
+<label for="lastvisit">Date of Your Last Visit:</label><br>
+<input type="date" id="lastvisit" name="lastvisit"><br><br>
+
+<label for="satisfaction">How satisfied were you with your visit?</label><br>
+<input type="range" id="satisfaction" name="satisfaction" min="1" max="10"><br><br>
+
+<p>Reason for Contact:</p>
+<input type="radio" id="question" name="reason">
+<label for="question">General Question</label><br>
+<input type="radio" id="feedback" name="reason">
+<label for="feedback">Cafe Feedback</label><br>
+
+<p>Favorite Drinks:</p>
+<input type="checkbox" id="espresso" name="drink">
+<label for="espresso">Espresso</label><br>
+<input type="checkbox" id="latte" name="drink">
+<label for="latte">Latte</label><br>
+<input type="checkbox" id="matcha" name="drink">
+<label for="matcha">Matcha</label><br>
+<input type="checkbox" id="other" name="drink">
+<label for="other">Other</label><br><br>
+
+<p>How did you hear about EvryDaze Cafe?</p>
+<input type="radio" id="friend" name="heard">
+<label for="friend">Friend or Family</label><br>
+<input type="radio" id="social" name="heard">
+<label for="social">Social Media</label><br>
+<input type="radio" id="walkby" name="heard">
+<label for="walkby">Walked By</label><br><br>
+
+<label for="comments">Additional Comments:</label><br>
+<textarea id="comments" name="comments" rows="4" cols="30"></textarea><br><br>
+<input type="submit" value="Submit">
+<input type="reset" value="Reset">
+
+</form>
+</main>
+<footer>
+<p> Copyright &copy; 2026 EvryDaze Cafe<br>
+<a href="mailto:contact@evrydaze.com">contact@evrydaze.com</a>
+</p>
+</footer>
+</div>
+</body>
+</html>

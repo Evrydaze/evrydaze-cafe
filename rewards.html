@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>EvryDaze Cafe</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="evrydaze.css" rel="stylesheet">
+<script>
+function calculateRewards() {
+var drinks = parseInt( 
+    document.getElementById("drinks").value); 
+if (isNaN(drinks)) { document.getElementById("result").innerHTML = "Please enter the number of drinks."; } 
+else { var points = drinks * 10;
+           document.getElementById("result").innerHTML = "You earned " + points + " reward points.";  }
+}
+</script>
+</head>
+<body>
+<div id="wrapper">
+<header>
+<a href="index.html"><img src="logo.png" alt="EvryDaze Cafe Logo" id="logo">
+</header>
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="menu.html">Menu</a>
+<a href="shop.html">Shop</a>
+<a href="rewards.html">Rewards</a>
+<a href="contact.html">Contact</a>
+<a href="faq.html">FAQ</a>
+</nav>
+<div id="rewardshero"></div>
+<main>
+<h2>EvryDaze Rewards</h2>
+<p>Join the EvryDaze rewards program and earn points every time you purchase a drink.</p>
+    <ul>
+    <li>Earn points with purchase</li>
+    <li>Redeem points for free drinks</li>
+    <li>Receive special evrydaze discounts</li>
+</ul>
+<h3>Rewards Calculator</h3>
+<p>Enter the number of drinks you purchased to see how many reward points you earned.</p>
+<label for="drinks">Number of Drinks:</label><br>
+<input type="number" id="drinks" min="0"><br><br>
+<input type="button" value="Calculate Points" onclick="calculateRewards()">
+<p id="result"></p>
+<p>Submit your information on our contact page to join the EvryDaze rewards program.</p>
+<p><a href="contact.html">Sign up for rewards today.</a></p>
+</main>
+<footer>
+<p> Copyright &copy; 2026 EvryDaze Cafe<br>
+<a href="mailto:contact@evrydaze.com">contact@evrydaze.com</a>
+</p>
+</footer>
+</div>
+</body>
+</html>
